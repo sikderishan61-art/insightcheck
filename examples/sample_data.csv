@@ -1,0 +1,30 @@
+id,name,email,age,country,salary,signup_date,status
+1,Alice Johnson,alice.johnson@example.com,29,USA,72000,2023-01-15,active
+2,Bob Smith,bob.smith@example.com,35,Canada,85000,2023-02-03,active
+3,Carla Gomez,carla.gomez@example.com,41,Spain,64000,2023-02-18,inactive
+4,David Lee,david.lee@example,28,USA,58000,2023-03-07,active
+5,Emma Brown,emma.brown@example.com,,UK,91000,2023-03-21,active
+6,Farid Khan,farid.khan@example.com,52,India,abc,2023-04-02,inactive
+7,Grace Kim,grace.kim@example.com,-4,South Korea,67000,2023-04-19,active
+8,Hassan Ali,hassan.ali@example.com,38,Bangladesh,45000,2023-05-11,active
+9,Isabel Silva,isabel.silva@example.com,31,Brazil,,2023-05-30,pending
+10,Jack Wilson,jack.wilson@example.com,250,USA,78000,2023-06-14,active
+11,Karen Mueller,karen.mueller@example.com,45,Germany,88000,2023-06-27,active
+12,Liam OBrien,liam.obrien@example.com,33,Ireland,71000,2023-07-09,inactive
+13,Mia Rossi,mia.rossi@example.com,27,Italy,59000,2023-07-22,active
+14,Noah Davis,noah.davis@example.com,39,USA,83000,2023-08-05,?
+15,Olivia Chen,olivia.chen@example.com,30,China,76000,2023-13-45,active
+16,Pedro Alvarez,pedro.alvarez@example.com,36,Mexico,62000,2023-08-29,active
+17,Quinn Taylor,,44,Australia,95000,2023-09-10,active
+18,Rina Patel,rina.patel@example.com,26,India,54000,2023-09-25,pending
+19,Sam Carter,sam.carter@example.com,48,Canada,99000000,2023-10-04,active
+20,Tara Nguyen,tara.nguyen@example.com,34,Vietnam,61000,2023-10-18,inactive
+21,Uma Reddy,uma.reddy@example.com,29,India,57000,2023-11-02,active
+22,Victor Hugo,victor.hugo@example.com,57,France,86000,2023-11-16,active
+23,Wendy Zhao,wendy.zhao@example.com,32,China,69000,2023-12-01,active
+24,Xavier Lopez,xavier.lopez@example.com,40,Spain,,2023-12-15,inactive
+25,Yara Haddad,yara.haddad@example.com,37,Lebanon,73000,2024-01-08,active
+26,Zane Foster,zane.foster@example.com,43,USA,81000,2024-01-22,active
+1,Alice Johnson,alice.johnson@example.com,29,USA,72000,2023-01-15,active
+2,Bob Smith,bob.smith@example.com,35,Canada,85000,2023-02-03,active
+29, ,blank.name@example.com,34,UK,66000,2024-02-10,active
